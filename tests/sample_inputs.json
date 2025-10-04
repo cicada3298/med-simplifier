@@ -1,0 +1,41 @@
+{
+  "cbc_case_low_hb_high_wbc": "Hemoglobin 10.2 g/dL (Low)\nWBC 11,200 /uL (High)\nPlatelets 180 k/uL",
+  
+  "cbc_case_all_normal": "Hemoglobin 13.8 g/dL\nWBC 7500 /uL\nPlatelets 260 k/uL\nRBC 4.8 10^6/uL\nMCV 90 fL",
+  
+  "cbc_case_low_platelets": "Hemoglobin 12.5 g/dL\nWBC 6000 /uL\nPlatelets 120 k/uL (Low)",
+  
+  "rbc_indices_case": "RBC 4.9 10^6/uL\nMCV 88 fL\nMCH 29 pg\nMCHC 33 g/dL\nRDW 13.2 %",
+  
+  "glucose_high_case": "Glucose 145 mg/dL (High)\nHemoglobin 13.5 g/dL",
+  
+  "glucose_normal_case": "Glucose 95 mg/dL\nHemoglobin 14.0 g/dL",
+  
+  "kidney_function_high": "Creatinine 1.5 mg/dL (High)\nBUN 25 mg/dL (High)\nSodium 140 mmol/L\nPotassium 4.3 mmol/L",
+  
+  "kidney_function_normal": "Creatinine 0.9 mg/dL\nBUN 14 mg/dL\nSodium 138 mmol/L\nPotassium 4.2 mmol/L",
+  
+  "liver_panel_high_alt_ast": "ALT 90 IU/L (High)\nAST 85 IU/L (High)\nALP 110 IU/L\nBilirubin 1.0 mg/dL",
+  
+  "liver_panel_normal": "ALT 32 IU/L\nAST 30 IU/L\nALP 98 IU/L\nBilirubin 0.8 mg/dL",
+  
+  "lipid_panel_mixed": "Cholesterol 220 mg/dL (High)\nHDL 38 mg/dL (Low)\nLDL 130 mg/dL (High)\nTriglycerides 160 mg/dL (High)",
+  
+  "lipid_panel_normal": "Cholesterol 180 mg/dL\nHDL 52 mg/dL\nLDL 100 mg/dL\nTriglycerides 120 mg/dL",
+  
+  "thyroid_panel": "TSH 5.5 uIU/mL (High)\nT3 1.2 ng/mL\nT4 7.8 ug/dL",
+  
+  "electrolytes_low_sodium": "Sodium 128 mmol/L (Low)\nPotassium 4.5 mmol/L\nChloride 100 mmol/L\nCalcium 9.2 mg/dL",
+  
+  "electrolytes_high_potassium": "Sodium 138 mmol/L\nPotassium 5.8 mmol/L (High)\nChloride 102 mmol/L\nCalcium 9.1 mg/dL",
+  
+  "iron_panel": "Iron 45 ug/dL (Low)\nTIBC 320 ug/dL\nFerritin 60 ng/mL",
+  
+  "vitamin_panel": "Vitamin D 18 ng/mL (Low)\nVitamin B12 950 pg/mL (High)",
+  
+  "infection_case": "CRP 12 mg/L (High)\nWBC 14,500 /uL (High)\nNeutrophils 80 %",
+  
+  "electrolytes_all_normal": "Sodium 140 mmol/L\nPotassium 4.1 mmol/L\nChloride 103 mmol/L\nCalcium 9.0 mg/dL",
+  
+  "broad_mixed_case": "Hemoglobin 11.0 g/dL (Low)\nWBC 13,000 /uL (High)\nPlatelets 180 k/uL\nGlucose 160 mg/dL (High)\nCreatinine 1.6 mg/dL (High)\nALT 75 IU/L (High)\nHDL 35 mg/dL (Low)"
+}

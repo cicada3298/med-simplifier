@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+pillow
+opencv-python
+pytesseract
+pdf2image
+rapidfuzz
+symspellpy
+python-multipart
+requests
+pytest
+python-dotenv
+openai       
